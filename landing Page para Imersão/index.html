@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imersão - Transformação em Foco</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <section class="hero-section">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1>Domine o [TEMA DA IMERSÃO]</h1>
+            <p>Aprenda o método prático para alcançar [OBJETIVO PRINCIPAL].</p>
+        </div>
+    </section>
+
+    <section id="capture">
+        <h2>Garanta sua vaga na lista de espera</h2>
+        
+        <form id="meuFormulario">
+            <input type="text" name="Nome" placeholder="Seu nome completo" required>
+            <input type="email" name="Email" placeholder="Seu melhor e-mail" required>
+            <input type="tel" name="WhatsApp" placeholder="Seu WhatsApp" required>
+            <button type="submit">QUERO ME INSCREVER</button>
+        </form>
+
+        <div id="mensagem-sucesso" style="display: none; text-align: center; padding: 20px;">
+            <h2 style="color: #27ae60;">Inscrição realizada com sucesso!</h2>
+            <p>Confira seu WhatsApp para mais detalhes em breve.</p>
+        </div>
+    </section>
+
+    <script>
+        const formulario = document.getElementById('meuFormulario');
+        const mensagem = document.getElementById('mensagem-sucesso');
+
+        formulario.addEventListener('submit', function(e) {
+            e.preventDefault(); // Impede a página de recarregar
+            
+            // Oculta o formulário e mostra a mensagem
+            formulario.style.display = 'none';
+            mensagem.style.display = 'block';
+        });
+    </script>
+
+</body>
+</html>
